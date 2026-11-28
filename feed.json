@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28T01:09:39Z",
+    "generatedAt": "2026-11-28T15:07:10Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "8h",
+      "date": "22h",
       "relevance": "Medium",
       "title": "Storefront API 2027-01: ask `storeAvailability` for physical storefronts with `physicalStorefront: true`",
       "summary": "Storefront API version 2027-01 lets you ask ProductVariant.storeAvailability for walk-in storefront locations with a new physicalStorefront argument, without changing existing pickup behavior. Apps th…",
@@ -114,7 +114,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "5.1.0",
       "summary": "What's Changed App Run shopify app dev --store on a dev store with SHOPIFY_SERVICE_ACCOUNT_TOKEN. Add --fail-on-unresolved to shopify app security review, so an unresolved check or one with no result…",
@@ -140,7 +140,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "7d",
+      "date": "8d",
       "relevance": "Medium",
       "title": "File reference metafields can hold YouTube and Vimeo videos as of API version 2027-01",
       "summary": "",
