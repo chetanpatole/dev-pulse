@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T05:50:58Z",
+    "generatedAt": "2026-11-29T15:08:54Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -114,7 +114,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "5.1.0",
       "summary": "What's Changed App Run shopify app dev --store on a dev store with SHOPIFY_SERVICE_ACCOUNT_TOKEN. Add --fail-on-unresolved to shopify app security review, so an unresolved check or one with no result…",
@@ -140,7 +140,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "8d",
+      "date": "9d",
       "relevance": "Medium",
       "title": "File reference metafields can hold YouTube and Vimeo videos as of API version 2027-01",
       "summary": "",
