@@ -1,29 +1,68 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T01:11:28Z",
+    "generatedAt": "2026-12-02T01:21:14Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "5.1.0",
-    "what_changed": "Service account tokens If the App Management API doesn't return the app's client secret for your credentials, app execute, the app bulk commands, app webhook trigger and app dev for web apps stop with: This command needs the app's client secret, and the App Management API didn't return one for your credentials. To run them as yourself, unset SHOPIFY_SERVICE_ACCOUNT_TOKEN, log in with shopify auth…",
+    "headline": "`displayName` no longer exposes unapproved email or phone",
+    "what_changed": "On every API version, the displayName field no longer falls back to a customer's email address or phone number unless your app has access to that data. If a customer has no name and your app can't read their email or phone, displayName now returns •••. This change can affect apps that rely on displayName for customer contact details. Merge error messages in customerMergePreview and Customer.mergea…",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
     "code_lang": "",
     "code_example": "",
     "hashtags": [],
-    "source": "CLI",
-    "link": "https://github.com/Shopify/cli/releases/tag/5.1.0",
+    "source": "Changelog",
+    "link": "https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
+      "source": "Changelog",
+      "date": "8h",
+      "relevance": "Medium",
+      "title": "`displayName` no longer exposes unapproved email or phone",
+      "summary": "On every API version, the displayName field no longer falls back to a customer's email address or phone number unless your app has access to that data. If a customer has no name and your app can't rea…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/displayname-no-longer-exposes-unapproved-email-or-phone"
+    },
+    {
+      "type": "Update",
+      "source": "Hydrogen",
+      "date": "11h",
+      "relevance": "Medium",
+      "title": "@shopify/mini-oxygen@4.4.0",
+      "summary": "Minor Changes 6127d88: The Oxygen Vite plugin now uses the newest compatibility date its bundled Workers runtime supports, in both local development and the oxygen.json written for deployments, so loc…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://github.com/Shopify/hydrogen/releases/tag/%40shopify%2Fmini-oxygen%404.4.0"
+    },
+    {
+      "type": "Update",
+      "source": "Hydrogen",
+      "date": "11h",
+      "relevance": "Medium",
+      "title": "@shopify/hydrogen@2026.10.4",
+      "summary": "Minor Changes 284b960: createCustomerAccountServerHandlers now also serves GET /account/widget-data, the JSON that Shopify's component reads from its account-data-url attribute. The route returns the…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://github.com/Shopify/hydrogen/releases/tag/%40shopify%2Fhydrogen%402026.10.4"
+    },
+    {
+      "type": "Update",
       "source": "CLI",
-      "date": "10h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "5.1.0",
       "summary": "Service account tokens If the App Management API doesn't return the app's client secret for your credentials, app execute, the app bulk commands, app webhook trigger and app dev for web apps stop with…",
@@ -36,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "Storefront API 2027-01: ask `storeAvailability` for physical storefronts with `physicalStorefront: true`",
       "summary": "Storefront API version 2027-01 lets you ask ProductVariant.storeAvailability for walk-in storefront locations with a new physicalStorefront argument, without changing existing pickup behavior. Apps th…",
@@ -49,7 +88,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "@shopify/hydrogen@2026.4.9",
       "summary": "Patch Changes customerAccount.authorize() now redirects to the normalized same-origin path of the saved post-sign-in redirect, and falls back to defaultRedirectPath when the saved value doesn't resolv…",
@@ -62,7 +101,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "@shopify/remix-oxygen@3.0.5",
       "summary": "Patch Changes Update React Router to 7.18. Hydrogen, @shopify/remix-oxygen and @shopify/cli-hydrogen now accept React Router ~7.18.5, and new projects default to React Router 7.18.6. (#4431) by @frede…",
@@ -75,7 +114,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "@shopify/hydrogen-react@2026.4.6",
       "summary": "Patch Changes Render rich text links with unsupported protocols or malformed URLs as text in the default components while preserving their formatting. (#4247) by @karreiro",
@@ -88,7 +127,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "@shopify/create-hydrogen@5.1.1",
       "summary": "Patch Changes Update the bundled CLI Kit to 5.0.0. (#4272) by @gonzaloriestra Update React Router to 7.18. Hydrogen, @shopify/remix-oxygen and @shopify/cli-hydrogen now accept React Router ~7.18.5, an…",
@@ -101,7 +140,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "@shopify/cli-hydrogen@13.2.0",
       "summary": "Minor Changes Add typed JSONL output for hydrogen debug cpu. (#4257) by @gonzaloriestra Expose hydrogen dev status, URLs, and logs through Dev Instances. (#4272) by @gonzaloriestra Add --json JSONL ou…",
@@ -114,7 +153,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "skeleton@2026.4.10",
       "summary": "Patch Changes Update React Router to 7.18. Hydrogen, @shopify/remix-oxygen and @shopify/cli-hydrogen now accept React Router ~7.18.5, and new projects default to React Router 7.18.6. (#4431) by @frede…",
@@ -127,7 +166,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "10d",
+      "date": "11d",
       "relevance": "Medium",
       "title": "`eventBridgeServerPixelUpdate` and `pubSubServerPixelUpdate` now require user access to the app",
       "summary": "Starting November 20, 2026, the eventBridgeServerPixelUpdate and pubSubServerPixelUpdate mutations reject online access tokens for users who don't have access to the app. The change applies to all Gra…",
@@ -136,50 +175,11 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/eventbridgeserverpixelupdate-and-pubsubserverpixelupdate-now-require-user-access-to-the-app"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "10d",
-      "relevance": "Medium",
-      "title": "File reference metafields can hold YouTube and Vimeo videos as of API version 2027-01",
-      "summary": "",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/file-reference-metafields-can-hold-youtube-and-vimeo-videos-as-of-api-version-2027-01"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "11d",
-      "relevance": "Medium",
-      "title": "App security updates: IP allowlist due tomorrow",
-      "summary": "The busiest shopping weeks of the year are almost here. Thanks to everyone who’s already turned on an IP allowlist, enabled expiring tokens, and taken other steps to help keep merchants protected when…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/app-security-updates-ip-allowlist-due-tomorrow"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "11d",
-      "relevance": "Medium",
-      "title": "Show image swatches for product options in the Catalog API",
-      "summary": "The Catalog API can now return an image for each product option value, such as a color, so you can show buyers a picture of each choice instead of only its name. Swatches are available when you reques…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/show-image-swatches-for-product-options-in-the-catalog-api"
     }
   ],
   "recap": {
-    "dateRange": "Nov 24 – Dec 01",
-    "basis": "Based on 8 updates this week",
+    "dateRange": "Nov 25 – Dec 02",
+    "basis": "Based on 11 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
