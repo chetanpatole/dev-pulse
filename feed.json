@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T20:22:12Z",
+    "generatedAt": "2026-12-05T06:16:00Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "22m",
+      "date": "10h",
       "relevance": "Medium",
       "title": "First sign-in form redirect and return_to parameter for customer accounts",
       "summary": "When a customer signs in to customer accounts for the first time, the merchant can now redirect them to an optional form to collect additional profile information. Shopify adds a return_to query param…",
@@ -36,7 +36,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "1h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "`allowed_sources` now supports bucket paths for shared storage hosts",
       "summary": "You can now add bucket paths for path-style Amazon S3, Google Cloud Storage, and Cloud Storage for Firebase URLs to your app's allowed_sources list in shopify.app.toml. What changed Network access dec…",
@@ -49,20 +49,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3h",
-      "relevance": "Medium",
-      "title": "`orderCreate` requires `write_customers` to update an existing customer with `customer.toUpsert`",
-      "summary": "Starting December 3, 2026, the orderCreate mutation needs the write_customers access scope to change a customer who already exists. The change applies to all GraphQL Admin API versions. What changed W…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "3h",
+      "date": "13h",
       "relevance": "Medium",
       "title": "Catalog API returns shipping prices and delivery dates",
       "summary": "The Catalog API now returns shipping prices and estimated delivery dates. search_catalog, lookup_catalog, and get_product add a fulfillment field to each physical variant in variants[]. It's a new fie…",
@@ -75,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "7h",
+      "date": "17h",
       "relevance": "Medium",
       "title": "Timestamp filters match whole seconds",
       "summary": "Starting in API version 2027-01, timestamp filters in the GraphQL Admin API treat values without fractional seconds, such as created_at:<'2026-09-15T12:00:02Z', as referring to the whole second. If yo…",
@@ -88,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "23h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "App security updates: New protections on the way",
       "summary": "It was another record-breaking Black Friday Cyber Monday for Shopify merchants, and your apps were part of making it happen. Thank you for helping merchants meet the moment, and for putting in the sec…",
@@ -101,7 +88,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "23h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "5.2.1",
       "summary": "What's Changed CLI Fix npx and npm web commands, such as predev, failing with MODULE_NOT_FOUND on Windows",
@@ -140,7 +127,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "1d",
+      "date": "2d",
       "relevance": "Medium",
       "title": "Access app logs in Shopify CLI",
       "summary": "Shopify CLI version 5.2 adds the shopify app logs command, which lists your app's recent logs in your terminal. It returns the same logs you see in the Dev Dashboard, including webhook deliveries, Gra…",
@@ -153,7 +140,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "1d",
+      "date": "2d",
       "relevance": "Medium",
       "title": "5.2.0",
       "summary": "What's Changed App Commands that authenticate as the app, such as app execute, the bulk operation commands and app dev, read the app's client secret from SHOPIFY_CLI_APP_CLIENT_SECRET when it's set. O…",
@@ -175,11 +162,24 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/marketupdate-now-honours-enabled-false-for-condition-backed-markets"
+    },
+    {
+      "type": "Update",
+      "source": "Changelog",
+      "date": "2d",
+      "relevance": "Medium",
+      "title": "Storefront API cart delivery groups now include pickup",
+      "summary": "Starting December 7, 2026, carts in all Storefront API versions can return more than one delivery group, including pickup groups. Previously, cart.deliveryGroups only returned shipping groups. What ch…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group"
     }
   ],
   "recap": {
-    "dateRange": "Nov 27 – Dec 04",
-    "basis": "Based on 19 updates this week",
+    "dateRange": "Nov 28 – Dec 05",
+    "basis": "Based on 18 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
