@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T05:59:52Z",
+    "generatedAt": "2026-12-06T15:31:36Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "9h",
+      "date": "19h",
       "relevance": "Medium",
       "title": "Transfer custom apps to merchant organizations",
       "summary": "You can now transfer a custom app from your Partner organization to the merchant organization where it's installed. Transfers happen directly in the Dev Dashboard. The app keeps its client ID, client…",
@@ -75,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "1d",
+      "date": "2d",
       "relevance": "Medium",
       "title": "Timestamp filters match whole seconds",
       "summary": "Starting in API version 2027-01, timestamp filters in the GraphQL Admin API treat values without fractional seconds, such as created_at:<'2026-09-15T12:00:02Z', as referring to the whole second. If yo…",
@@ -127,7 +127,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "`allowed_sources` now supports secure WebSocket connections",
       "summary": "You can now add secure WebSocket servers to your app's allowed_sources list in shopify.app.toml. What changed Network access declarations previously supported HTTPS servers only. You can now include s…",
