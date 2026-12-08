@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T01:22:26Z",
+    "generatedAt": "2026-12-08T17:43:36Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "5.2.2",
-    "what_changed": "What's Changed App Update function-runner to v9.2.4, which fixes GHSA-rm8f-vcr6-px49 and GHSA-r867-x5wq-42pr.",
+    "headline": "5.2.3",
+    "what_changed": "What's Changed App Fix app dev on Windows not reloading the app when shopify.app.toml changes CLI Auto-upgrade no longer installs a release that doesn't support your Node version Remove Shopify tokens and Theme Access passwords from the error reports and usage analytics that the CLI sends, also from the details that plugins add to error reports. shopify upgrade and the upgrade notice no longer off…",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
@@ -16,14 +16,40 @@
     "code_example": "",
     "hashtags": [],
     "source": "CLI",
-    "link": "https://github.com/Shopify/cli/releases/tag/5.2.2",
+    "link": "https://github.com/Shopify/cli/releases/tag/5.2.3",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
       "source": "CLI",
-      "date": "6h",
+      "date": "2m",
+      "relevance": "Medium",
+      "title": "5.2.3",
+      "summary": "What's Changed App Fix app dev on Windows not reloading the app when shopify.app.toml changes CLI Auto-upgrade no longer installs a release that doesn't support your Node version Remove Shopify tokens…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://github.com/Shopify/cli/releases/tag/5.2.3"
+    },
+    {
+      "type": "Update",
+      "source": "Changelog",
+      "date": "3h",
+      "relevance": "Medium",
+      "title": "Service account tokens can no longer read an app's client secret",
+      "summary": "Starting December 8, 2026, the App Management API stops returning an app's client secret and credentials refresh token to service account tokens with restricted app access. This includes App Automatio…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/service-account-tokens-no-longer-receive-app-client-secrets"
+    },
+    {
+      "type": "Update",
+      "source": "CLI",
+      "date": "22h",
       "relevance": "Medium",
       "title": "5.2.2",
       "summary": "What's Changed App Update function-runner to v9.2.4, which fixes GHSA-rm8f-vcr6-px49 and GHSA-r867-x5wq-42pr.",
@@ -75,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "Catalog API returns shipping prices and delivery dates",
       "summary": "The Catalog API now returns shipping prices and estimated delivery dates. search_catalog, lookup_catalog, and get_product add a fulfillment field to each physical variant in variants[]. It's a new fie…",
@@ -88,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "Timestamp filters match whole seconds",
       "summary": "Starting in API version 2027-01, timestamp filters in the GraphQL Admin API treat values without fractional seconds, such as created_at:<'2026-09-15T12:00:02Z', as referring to the whole second. If yo…",
@@ -127,7 +153,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "Edit manual order-level discounts during an order edit",
       "summary": "Starting in API version 2027-01, you can add, update, and remove manual order-level discounts when you edit an order with the GraphQL Admin API. When your app targets 2027-01, you can manage manual di…",
@@ -140,7 +166,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "`allowed_sources` now supports secure WebSocket connections",
       "summary": "You can now add secure WebSocket servers to your app's allowed_sources list in shopify.app.toml. What changed Network access declarations previously supported HTTPS servers only. You can now include s…",
@@ -149,37 +175,11 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/allowed_sources-now-accepts-wss-origins-for-websockets"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "5d",
-      "relevance": "Medium",
-      "title": "Access app logs in Shopify CLI",
-      "summary": "Shopify CLI version 5.2 adds the shopify app logs command, which lists your app's recent logs in your terminal. It returns the same logs you see in the Dev Dashboard, including webhook deliveries, Gra…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs"
-    },
-    {
-      "type": "Update",
-      "source": "CLI",
-      "date": "5d",
-      "relevance": "Medium",
-      "title": "5.2.0",
-      "summary": "What's Changed App Commands that authenticate as the app, such as app execute, the bulk operation commands and app dev, read the app's client secret from SHOPIFY_CLI_APP_CLIENT_SECRET when it's set. O…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://github.com/Shopify/cli/releases/tag/5.2.0"
     }
   ],
   "recap": {
     "dateRange": "Dec 01 – Dec 08",
-    "basis": "Based on 18 updates this week",
+    "basis": "Based on 17 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
