@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T03:17:55Z",
+    "generatedAt": "2026-12-09T20:01:33Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "9h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "5.2.3",
       "summary": "What's Changed App Fix app dev on Windows not reloading the app when shopify.app.toml changes CLI Auto-upgrade no longer installs a release that doesn't support your Node version Remove Shopify tokens…",
@@ -36,7 +36,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "13h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "Service account tokens can no longer read an app's client secret",
       "summary": "Starting December 8, 2026, Shopify stops returning an app's client secret and credentials refresh token to service account tokens with restricted app access. This includes App Automation Tokens, which…",
@@ -49,7 +49,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "1d",
+      "date": "2d",
       "relevance": "Medium",
       "title": "5.2.2",
       "summary": "What's Changed App Update function-runner to v9.2.4, which fixes GHSA-rm8f-vcr6-px49 and GHSA-r867-x5wq-42pr.",
@@ -62,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "Transfer custom apps to merchant organizations",
       "summary": "You can now transfer a custom app from your Partner organization to the merchant organization where it's installed. Transfers happen directly in the Dev Dashboard. The app keeps its client ID, client…",
@@ -75,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "First sign-in form redirect and return_to parameter for customer accounts",
       "summary": "When a customer signs in to customer accounts for the first time, the merchant can now redirect them to an optional form to collect additional profile information. Shopify adds a return_to query param…",
@@ -88,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "`allowed_sources` now supports bucket paths for shared storage hosts",
       "summary": "You can now add bucket paths for path-style Amazon S3, Google Cloud Storage, and Cloud Storage for Firebase URLs to your app's allowed_sources list in shopify.app.toml. What changed Network access dec…",
@@ -101,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "Catalog API returns shipping prices and delivery dates",
       "summary": "The Catalog API now returns shipping prices and estimated delivery dates. search_catalog, lookup_catalog, and get_product add a fulfillment field to each physical variant in variants[]. It's a new fie…",
@@ -114,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "Timestamp filters match whole seconds",
       "summary": "Starting in API version 2027-01, timestamp filters in the GraphQL Admin API treat values without fractional seconds, such as created_at:<'2026-09-15T12:00:02Z', as referring to the whole second. If yo…",
@@ -153,7 +153,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "5d",
+      "date": "6d",
       "relevance": "Medium",
       "title": "Edit manual order-level discounts during an order edit",
       "summary": "Starting in API version 2027-01, you can add, update, and remove manual order-level discounts when you edit an order with the GraphQL Admin API. When your app targets 2027-01, you can manage manual di…",
@@ -166,7 +166,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "5d",
+      "date": "6d",
       "relevance": "Medium",
       "title": "`allowed_sources` now supports secure WebSocket connections",
       "summary": "You can now add secure WebSocket servers to your app's allowed_sources list in shopify.app.toml. What changed Network access declarations previously supported HTTPS servers only. You can now include s…",
@@ -179,7 +179,7 @@
   ],
   "recap": {
     "dateRange": "Dec 02 – Dec 09",
-    "basis": "Based on 17 updates this week",
+    "basis": "Based on 14 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
