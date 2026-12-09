@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T17:43:36Z",
+    "generatedAt": "2026-12-09T03:17:55Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "2m",
+      "date": "9h",
       "relevance": "Medium",
       "title": "5.2.3",
       "summary": "What's Changed App Fix app dev on Windows not reloading the app when shopify.app.toml changes CLI Auto-upgrade no longer installs a release that doesn't support your Node version Remove Shopify tokens…",
@@ -36,10 +36,10 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3h",
+      "date": "13h",
       "relevance": "Medium",
       "title": "Service account tokens can no longer read an app's client secret",
-      "summary": "Starting December 8, 2026, the App Management API stops returning an app's client secret and credentials refresh token to service account tokens with restricted app access. This includes App Automatio…",
+      "summary": "Starting December 8, 2026, Shopify stops returning an app's client secret and credentials refresh token to service account tokens with restricted app access. This includes App Automation Tokens, which…",
       "impact": "Mainly affects developers",
       "action_needed": false,
       "deadline": "",
@@ -49,7 +49,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "22h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "5.2.2",
       "summary": "What's Changed App Update function-runner to v9.2.4, which fixes GHSA-rm8f-vcr6-px49 and GHSA-r867-x5wq-42pr.",
@@ -62,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Transfer custom apps to merchant organizations",
       "summary": "You can now transfer a custom app from your Partner organization to the merchant organization where it's installed. Transfers happen directly in the Dev Dashboard. The app keeps its client ID, client…",
@@ -75,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "First sign-in form redirect and return_to parameter for customer accounts",
       "summary": "When a customer signs in to customer accounts for the first time, the merchant can now redirect them to an optional form to collect additional profile information. Shopify adds a return_to query param…",
@@ -88,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "`allowed_sources` now supports bucket paths for shared storage hosts",
       "summary": "You can now add bucket paths for path-style Amazon S3, Google Cloud Storage, and Cloud Storage for Firebase URLs to your app's allowed_sources list in shopify.app.toml. What changed Network access dec…",
@@ -127,7 +127,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "App security updates: New protections on the way",
       "summary": "It was another record-breaking Black Friday Cyber Monday for Shopify merchants, and your apps were part of making it happen. Thank you for helping merchants meet the moment, and for putting in the sec…",
@@ -140,7 +140,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "5.2.1",
       "summary": "What's Changed CLI Fix npx and npm web commands, such as predev, failing with MODULE_NOT_FOUND on Windows",
@@ -178,7 +178,7 @@
     }
   ],
   "recap": {
-    "dateRange": "Dec 01 – Dec 08",
+    "dateRange": "Dec 02 – Dec 09",
     "basis": "Based on 17 updates this week",
     "headline": "A quieter week.",
     "themes": [],
