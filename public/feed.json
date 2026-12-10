@@ -1,25 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T20:01:33Z",
+    "generatedAt": "2026-12-10T13:13:47Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "5.2.3",
-    "what_changed": "What's Changed App Fix app dev on Windows not reloading the app when shopify.app.toml changes CLI Auto-upgrade no longer installs a release that doesn't support your Node version Remove Shopify tokens and Theme Access passwords from the error reports and usage analytics that the CLI sends, also from the details that plugins add to error reports. shopify upgrade and the upgrade notice no longer off…",
+    "headline": "Mastercard Transaction Link Identifier in the Payments Apps API",
+    "what_changed": "Mastercard returns a Transaction Link Identifier (TLID) when it processes a card payment or a card verification. Shopify uses the TLID to link later merchant-initiated payments, such as subscription renewals, to the original payment or verification. As of API version 2027-01, you can send the TLID to Shopify: paymentSessionResolve has a new optional transactionLinkId argument, in addition to netwo…",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
     "code_lang": "",
     "code_example": "",
     "hashtags": [],
-    "source": "CLI",
-    "link": "https://github.com/Shopify/cli/releases/tag/5.2.3",
+    "source": "Changelog",
+    "link": "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api",
     "also_worth_knowing": []
   },
   "updates": [
+    {
+      "type": "Update",
+      "source": "Changelog",
+      "date": "2h",
+      "relevance": "Medium",
+      "title": "Mastercard Transaction Link Identifier in the Payments Apps API",
+      "summary": "Mastercard returns a Transaction Link Identifier (TLID) when it processes a card payment or a card verification. Shopify uses the TLID to link later merchant-initiated payments, such as subscription r…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/mastercard-transaction-link-identifier-in-the-payments-apps-api"
+    },
+    {
+      "type": "Update",
+      "source": "Changelog",
+      "date": "13h",
+      "relevance": "Medium",
+      "title": "New custom apps must enable access to protected customer data",
+      "summary": "Starting today, all apps need access to protected customer data before they can read customer data with Shopify's APIs. You can enable access for your app in the Dev Dashboard. What changed Partner cu…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/new-custom-apps-must-enable-access-to-protected-customer-data"
+    },
     {
       "type": "Update",
       "source": "CLI",
@@ -114,7 +140,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "5d",
+      "date": "6d",
       "relevance": "Medium",
       "title": "Timestamp filters match whole seconds",
       "summary": "Starting in API version 2027-01, timestamp filters in the GraphQL Admin API treat values without fractional seconds, such as created_at:<'2026-09-15T12:00:02Z', as referring to the whole second. If yo…",
@@ -127,7 +153,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "5d",
+      "date": "6d",
       "relevance": "Medium",
       "title": "App security updates: New protections on the way",
       "summary": "It was another record-breaking Black Friday Cyber Monday for Shopify merchants, and your apps were part of making it happen. Thank you for helping merchants meet the moment, and for putting in the sec…",
@@ -140,7 +166,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "5d",
+      "date": "6d",
       "relevance": "Medium",
       "title": "5.2.1",
       "summary": "What's Changed CLI Fix npx and npm web commands, such as predev, failing with MODULE_NOT_FOUND on Windows",
@@ -149,37 +175,11 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://github.com/Shopify/cli/releases/tag/5.2.1"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "6d",
-      "relevance": "Medium",
-      "title": "Edit manual order-level discounts during an order edit",
-      "summary": "Starting in API version 2027-01, you can add, update, and remove manual order-level discounts when you edit an order with the GraphQL Admin API. When your app targets 2027-01, you can manage manual di…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/edit-manual-order-level-discounts-during-an-order-edit"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "6d",
-      "relevance": "Medium",
-      "title": "`allowed_sources` now supports secure WebSocket connections",
-      "summary": "You can now add secure WebSocket servers to your app's allowed_sources list in shopify.app.toml. What changed Network access declarations previously supported HTTPS servers only. You can now include s…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/allowed_sources-now-accepts-wss-origins-for-websockets"
     }
   ],
   "recap": {
-    "dateRange": "Dec 02 – Dec 09",
-    "basis": "Based on 14 updates this week",
+    "dateRange": "Dec 03 – Dec 10",
+    "basis": "Based on 13 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
