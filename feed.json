@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T21:38:43Z",
+    "generatedAt": "2026-12-13T11:53:16Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "22h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "Polaris 2.1-r.c available to test",
       "summary": "The Polaris 2.1 release candidate brings new picker, field, and table components; adds selection, sorting, filters, and nested rows to the table component; fixes many accessibility and layout bugs; an…",
@@ -36,7 +36,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "23h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "App security updates: Patch your ID token validation",
       "summary": "Keep up the app security momentum. We’re just three weeks out from the January 1, 2027 deadlines that need attention from public app builders, plus a library update we recommend making today, new prot…",
@@ -178,7 +178,7 @@
     }
   ],
   "recap": {
-    "dateRange": "Dec 05 – Dec 12",
+    "dateRange": "Dec 06 – Dec 13",
     "basis": "Based on 19 updates this week",
     "headline": "A quieter week.",
     "themes": [],
