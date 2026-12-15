@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T03:21:04Z",
+    "generatedAt": "2026-12-15T00:41:06Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "Polaris 2.1-r.c available to test",
-    "what_changed": "The Polaris 2.1 release candidate brings new picker, field, and table components; adds selection, sorting, filters, and nested rows to the table component; fixes many accessibility and layout bugs; and raises the minimum supported browsers. It's now available to test.",
+    "headline": "Resolved market metafields on Localization in API version 2027-01",
+    "what_changed": "As of API version 2027-01, the Storefront API, Function APIs, checkout UI extensions, and order status UI extensions add resolved market metafield fields on Localization. They return metafield values resolved across every market a buyer matches. This replaces metafield reads through the deprecated Localization.market field and adds market metafield reads to UI extensions. No immediate action is re…",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
@@ -16,14 +16,40 @@
     "code_example": "",
     "hashtags": [],
     "source": "Changelog",
-    "link": "https://shopify.dev/changelog/polaris-2-1-r-c-1",
+    "link": "https://shopify.dev/changelog/resolved-market-metafields-on-localization-in-api-version-2027-01",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
       "source": "Changelog",
+      "date": "7h",
+      "relevance": "Medium",
+      "title": "Resolved market metafields on Localization in API version 2027-01",
+      "summary": "As of API version 2027-01, the Storefront API, Function APIs, checkout UI extensions, and order status UI extensions add resolved market metafield fields on Localization. They return metafield values…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/resolved-market-metafields-on-localization-in-api-version-2027-01"
+    },
+    {
+      "type": "Update",
+      "source": "Changelog",
       "date": "2d",
+      "relevance": "Medium",
+      "title": "Manage merchant tax registrations with the Tax Registration API and webhook",
+      "summary": "Starting in GraphQL Admin API 2027-01, approved Shopify Tax Platform partners can query, upsert, delete, and subscribe to changes for a merchant’s tax registrations using the taxRegistrations query, t…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook"
+    },
+    {
+      "type": "Update",
+      "source": "Changelog",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Polaris 2.1-r.c available to test",
       "summary": "The Polaris 2.1 release candidate brings new picker, field, and table components; adds selection, sorting, filters, and nested rows to the table component; fixes many accessibility and layout bugs; an…",
@@ -36,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "App security updates: Patch your ID token validation",
       "summary": "Keep up the app security momentum. We’re just three weeks out from the January 1, 2027 deadlines that need attention from public app builders, plus a library update we recommend making today, new prot…",
@@ -49,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Public apps without an IP allowlist will be uninstalled",
       "summary": "Public apps that aren't enforcing an IP allowlist have been delisted from the Shopify App Store and blocked from new installs since November 20, 2026. These apps will now be uninstalled from all merch…",
@@ -62,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Read created and updated sources with CollectionUpdatePayload.changes in API version 2027-01",
       "summary": "As of API version 2027-01 in the GraphQL Admin API, the CollectionUpdatePayload.changes field returns the sources that a collectionUpdate mutation created or explicitly updated, along with the inclusi…",
@@ -75,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Add linkedCollections field to CollectionSource in API version 2027-01",
       "summary": "As of API version 2027-01 in the GraphQL Admin API, the CollectionSource.linkedCollections connection returns the collections that use a collection source. This change is additive, so existing queries…",
@@ -88,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Write-off order balances with the GraphQL Admin API and Customer Account API",
       "summary": "Write off order balances with the GraphQL Admin API As of API version 2027-01, the GraphQL Admin API adds the orderCreateWriteOff and orderReverseWriteOffs mutations, plus new fields that let you read…",
@@ -101,7 +127,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "5.2.4",
       "summary": "What's Changed App Fix security scan false positives for static HTML and missed literal-prefixed dynamic HTML.",
@@ -114,7 +140,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "New `blog_reference` and `list.blog_reference` metafield definition types",
       "summary": "As of API version 2027-01, metafields can reference blogs in the shop's online store. The GraphQL Admin API and the Storefront API support two new metafield definition types, blog_reference and list.b…",
@@ -127,7 +153,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Search metaobjects in Shopify Functions",
       "summary": "Starting in API version 2027-01, you can use the new metaobjects field on Shop in a function’s input query to read and search multiple entries of an app-owned metaobject type. This is an additive chan…",
@@ -140,7 +166,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "3d",
+      "date": "4d",
       "relevance": "Medium",
       "title": "Multiple payment accounts for third-party payment providers",
       "summary": "Payment apps can now support a separate payment account for each business entity in a merchant’s store. When you opt in, merchants can use the same third-party payment provider across their business e…",
@@ -149,37 +175,11 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/multiple-payment-accounts-for-third-party-payment-providers"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "3d",
-      "relevance": "Medium",
-      "title": "`LineItem` now includes `returnPromises`",
-      "summary": "As of GraphQL Admin API version 2027-01, the LineItem object has a returnPromises field. It returns the return terms that applied to the line item when it was added to the order, so your app can show…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/lineitem-now-includes-returnpromises"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "3d",
-      "relevance": "Medium",
-      "title": "Declarative collection reorders with operation in API version 2027-01",
-      "summary": "As of API version 2027-01, the collectionReorderProducts mutation accepts a new operation argument that lets you describe the final order of products in a manually sorted collection. You don’t need to…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/declarative-collection-reorders-with-operation"
     }
   ],
   "recap": {
-    "dateRange": "Dec 07 – Dec 14",
-    "basis": "Based on 19 updates this week",
+    "dateRange": "Dec 08 – Dec 15",
+    "basis": "Based on 20 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
