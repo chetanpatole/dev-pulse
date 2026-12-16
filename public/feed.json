@@ -1,29 +1,42 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T01:57:01Z",
+    "generatedAt": "2026-12-16T16:44:41Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "New customerPaymentMethodRemoteBillingAddressUpdate mutation corrects the billing address on a remote payment method",
-    "what_changed": "As of GraphQL Admin API version 2027-01, you can now use the customerPaymentMethodRemoteBillingAddressUpdate mutation to correct the billing address on a customer's PayPal billing agreement, or on a remote credit card that was imported with customerPaymentMethodRemoteCreate. This is an additive change, so existing integrations are unaffected and no action is required. What changed Before this chan…",
+    "headline": "5.2.6",
+    "what_changed": "What's Changed App app dev serves UI extension assets only from the extension's build output, and no longer follows symbolic links that point outside of it",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
     "code_lang": "",
     "code_example": "",
     "hashtags": [],
-    "source": "Changelog",
-    "link": "https://shopify.dev/changelog/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method",
+    "source": "CLI",
+    "link": "https://github.com/Shopify/cli/releases/tag/5.2.6",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
+      "source": "CLI",
+      "date": "3h",
+      "relevance": "Medium",
+      "title": "5.2.6",
+      "summary": "What's Changed App app dev serves UI extension assets only from the extension's build output, and no longer follows symbolic links that point outside of it",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://github.com/Shopify/cli/releases/tag/5.2.6"
+    },
+    {
+      "type": "Update",
       "source": "Changelog",
-      "date": "8h",
+      "date": "23h",
       "relevance": "Medium",
       "title": "New customerPaymentMethodRemoteBillingAddressUpdate mutation corrects the billing address on a remote payment method",
       "summary": "As of GraphQL Admin API version 2027-01, you can now use the customerPaymentMethodRemoteBillingAddressUpdate mutation to correct the billing address on a customer's PayPal billing agreement, or on a r…",
@@ -36,7 +49,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "8h",
+      "date": "23h",
       "relevance": "Medium",
       "title": "Change an order's shipping address during an order edit and get recalculated taxes",
       "summary": "As of GraphQL Admin API version 2027-01, you can use the orderEditUpdateShippingAddress mutation to change an order's shipping address in an order edit session. The mutation returns a CalculatedOrder…",
@@ -49,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "8h",
+      "date": "23h",
       "relevance": "Medium",
       "title": "Shopify IDs no longer imply order",
       "summary": "On January 18, 2027, we're changing how Shopify generates IDs. Previously, IDs always went up: Newer IDs were higher numbers than older IDs. New IDs don't follow this pattern, so a lower ID no longer…",
@@ -62,7 +75,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "11h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "5.2.5",
       "summary": "What's Changed Theme Show an error when .shopify, or a file that the CLI writes in it, isn't a regular folder or file",
@@ -162,19 +175,6 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/app-security-updates-patch-your-id-token-validation"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "4d",
-      "relevance": "Medium",
-      "title": "Public apps without an IP allowlist will be uninstalled",
-      "summary": "Public apps that aren't enforcing an IP allowlist have been delisted from the Shopify App Store and blocked from new installs since November 20, 2026. These apps will now be uninstalled from all merch…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/public-apps-without-an-ip-allowlist-will-be-uninstalled"
     }
   ],
   "recap": {
