@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T23:46:50Z",
+    "generatedAt": "2026-12-17T04:48:13Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "5.2.7",
-    "what_changed": "What's Changed App shopify app dev now applies only the extension fields that hosts can change from WebSocket update messages.",
+    "headline": "5.2.8",
+    "what_changed": "What's Changed CLI Retry rate-limited mutations that returned no result so throttled writes back off instead of failing",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
@@ -16,14 +16,27 @@
     "code_example": "",
     "hashtags": [],
     "source": "CLI",
-    "link": "https://github.com/Shopify/cli/releases/tag/5.2.7",
+    "link": "https://github.com/Shopify/cli/releases/tag/5.2.8",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
       "source": "CLI",
-      "date": "2h",
+      "date": "1h",
+      "relevance": "Medium",
+      "title": "5.2.8",
+      "summary": "What's Changed CLI Retry rate-limited mutations that returned no result so throttled writes back off instead of failing",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://github.com/Shopify/cli/releases/tag/5.2.8"
+    },
+    {
+      "type": "Update",
+      "source": "CLI",
+      "date": "7h",
       "relevance": "Medium",
       "title": "5.2.7",
       "summary": "What's Changed App shopify app dev now applies only the extension fields that hosts can change from WebSocket update messages.",
@@ -36,7 +49,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "5h",
+      "date": "10h",
       "relevance": "Medium",
       "title": "@shopify/cli-hydrogen@13.2.1",
       "summary": "Patch Changes Update @shopify/oxygen-cli to 6.0.1 so file upload retries rebuild the FormData body and read stream on each attempt, fail fast on non-retryable 4xx storage rejections, and include the H…",
@@ -49,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "New STORE_CREDIT_PAYMENT_FAILED error code for subscription billing attempts",
       "summary": "As of GraphQL Admin API version 2027-01, a subscription billing attempt returns the STORE_CREDIT_PAYMENT_FAILED error code when its store credit payment fails and Shopify processes no other payment. E…",
@@ -62,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Function-backed Admin API objects now share consistent function references",
       "summary": "Starting in GraphQL Admin API version 2027-01, function-backed objects use one consistent pattern: Read a Function through the shopifyFunction field. Get a deleted object's ID back from its delete mut…",
@@ -75,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "`collection_type` query filter deprecated",
       "summary": "As of API version 2027-01, collection_type is deprecated in the Admin GraphQL API, the Storefront API and the REST Admin API. The deprecation covers the collection_type search filter for collections a…",
@@ -88,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "REST Admin API draft order create, update and complete now redact protected customer data",
       "summary": "The REST Admin API draft_orders create, update, and complete endpoints now apply protected customer data rules to their responses in all API versions. If your app isn't approved for a customer's name,…",
@@ -101,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "9h",
+      "date": "14h",
       "relevance": "Medium",
       "title": "ShopifyQL `sessions` queries now include server-side-only sessions",
       "summary": "What's changing Shopify Analytics now records sessions identified only through server-side events, alongside sessions with browser tracking. The session_browser_activity field on sessions tells them a…",
@@ -114,7 +127,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "10h",
+      "date": "15h",
       "relevance": "Medium",
       "title": "5.2.6",
       "summary": "What's Changed App app dev serves UI extension assets only from the extension's build output, and no longer follows symbolic links that point outside of it",
@@ -162,23 +175,10 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order"
-    },
-    {
-      "type": "Update",
-      "source": "CLI",
-      "date": "1d",
-      "relevance": "Medium",
-      "title": "5.2.5",
-      "summary": "What's Changed Theme Show an error when .shopify, or a file that the CLI writes in it, isn't a regular folder or file",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://github.com/Shopify/cli/releases/tag/5.2.5"
     }
   ],
   "recap": {
-    "dateRange": "Dec 09 – Dec 16",
+    "dateRange": "Dec 10 – Dec 17",
     "basis": "Based on 31 updates this week",
     "headline": "A quieter week.",
     "themes": [],
