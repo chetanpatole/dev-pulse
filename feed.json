@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T21:49:24Z",
+    "generatedAt": "2026-12-18T04:06:36Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "Introducing Partner Health for all partners",
-    "what_changed": "Partner Health is rolling out to Partner organizations in the Dev Dashboard and Organization settings. You can see your organization’s standing, Establishing or Good, and complete two baseline setup tasks before Partner Health starts gating sensitive actions in early January 2027. What changed Verification steps and account requirements previously lived across separate workflows, which made it har…",
+    "headline": "Important security updates released for Shopify’s official app packages",
+    "what_changed": "We've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security Advisory for each update. Upgrade to the patched versions as soon as possible, and review the advisories for your packages for any additional next steps. Packages updated: JavaScript: @shopify/shopify-api (15.1.5), @shopify/shopify-app-remix (6.0.9), @shopify/s…",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
@@ -16,14 +16,27 @@
     "code_example": "",
     "hashtags": [],
     "source": "Changelog",
-    "link": "https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard",
+    "link": "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "1h",
+      "date": "5h",
+      "relevance": "Medium",
+      "title": "Important security updates released for Shopify’s official app packages",
+      "summary": "We've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security Advisory for each update. Upgrade to the patched versions as…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages"
+    },
+    {
+      "type": "Update",
+      "source": "Changelog",
+      "date": "7h",
       "relevance": "Medium",
       "title": "Introducing Partner Health for all partners",
       "summary": "Partner Health is rolling out to Partner organizations in the Dev Dashboard and Organization settings. You can see your organization’s standing, Establishing or Good, and complete two baseline setup t…",
@@ -36,7 +49,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Shopify Functions cart input corrects discount allocations and fixed-amount values in API version 2027-04",
       "summary": "As of API version 2027-04, the Shopify Functions cart input gives correct discount data for bundle lines, split lines, and fixed-amount discounts. Earlier versions give wrong data in these three cases…",
@@ -49,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Manage Events subscriptions for individual shops",
       "summary": "Starting with version 2027-01 of the GraphQL Admin API, your app can create and manage Events subscriptions for individual shops without deploying a new app version. Filter deliveries with a metafield…",
@@ -62,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Translations can record their source in API version 2027-01",
       "summary": "As of API version 2027-01, the GraphQL Admin API has a source field that records how each translation was made, for example by an AI agent or by a person. The change affects apps that write or read tr…",
@@ -75,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "New GraphQL Admin API mutations to edit individual draft order line items",
       "summary": "In the unstable version of the GraphQL Admin API, you can add, change, and remove individual draft order line items without resending the full lineItems list. Each new mutation returns the draft order…",
@@ -88,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "`orderCreate` and REST `POST /orders` require `write_customers` to update an existing customer",
       "summary": "Starting January 14, 2027, the orderCreate mutation and the REST Admin API's POST /orders.json endpoint need the write_customers access scope to change a customer who already exists. The change applie…",
@@ -101,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Read and set channel mapping rules with the GraphQL Admin API",
       "summary": "Read and set channel mapping rules with the GraphQL Admin API As of GraphQL Admin API version 2027-01, apps can read a channel's listing schema with Channel.listingSchema and save mapping rules with t…",
@@ -114,7 +127,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "18h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "5.2.8",
       "summary": "What's Changed CLI Retry rate-limited mutations that returned no result so throttled writes back off instead of failing",
@@ -162,24 +175,11 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "1d",
-      "relevance": "Medium",
-      "title": "Function-backed Admin API objects now share consistent function references",
-      "summary": "Starting in GraphQL Admin API version 2027-01, function-backed objects use one consistent pattern: Read a Function through the shopifyFunction field. Get a deleted object's ID back from its delete mut…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/function-backed-admin-api-objects-now-share-consistent-function-references"
     }
   ],
   "recap": {
-    "dateRange": "Dec 10 – Dec 17",
-    "basis": "Based on 34 updates this week",
+    "dateRange": "Dec 11 – Dec 18",
+    "basis": "Based on 35 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
