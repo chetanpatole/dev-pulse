@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T04:00:28Z",
+    "generatedAt": "2026-12-19T11:32:45Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "13h",
       "relevance": "Medium",
       "title": "Polaris 2.1 release candidate update",
       "summary": "polaris-2.1-rc.js and @shopify/polaris-types@next now include new table filters, React 18 event handler support, and layout, accessibility, and performance fixes. If your app is using 2.1-rc, you'll g…",
@@ -36,7 +36,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "8h",
+      "date": "15h",
       "relevance": "Medium",
       "title": "@shopify/mini-oxygen@4.5.0",
       "summary": "Minor Changes Expose compatibilityDate directly on OxygenPluginOptions in @shopify/mini-oxygen/vite with calendar-date validation, and check environments.ssr.build.outDir before falling back to dist/s…",
@@ -49,7 +49,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "8h",
+      "date": "15h",
       "relevance": "Medium",
       "title": "@shopify/hydrogen@2026.10.5",
       "summary": "Minor Changes Add createAppProxyServerHandlers(). Shopify apps such as Digital Downloads, reviews, wishlists, and loyalty programs serve pages and endpoints through app proxy URLs (/apps/*, /a/*, /com…",
@@ -62,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "11h",
+      "date": "18h",
       "relevance": "Medium",
       "title": "write_market_metafields scope restricted to app-owned market metafields",
       "summary": "You can no longer use the write_market_metafields access scope to write to merchant-owned market metafields or definitions. This is a breaking change across all supported GraphQL Admin API versions if…",
@@ -75,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "11h",
+      "date": "18h",
       "relevance": "Medium",
       "title": "Added `updatedAt` field to `InventoryTransfer`, `InventoryShipment`, and `InventoryCount`",
       "summary": "The GraphQL Admin API adds a non-null updatedAt field to InventoryTransfer, InventoryShipment, and InventoryCount starting in API version 2027-01. Apps that read inventory transfers, shipments, or cou…",
@@ -88,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "11h",
+      "date": "18h",
       "relevance": "Medium",
       "title": "REST Admin API fulfillment responses will require protected customer data access for customer fields",
       "summary": "Starting January 19, 2027, REST Admin API fulfillment responses will apply protected customer data rules in all API versions, rolling out gradually over the following weeks. If your app isn't approved…",
@@ -101,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "11h",
+      "date": "18h",
       "relevance": "Medium",
       "title": "Record inventory counts and track stock by bin",
       "summary": "The 2027-01 release candidate of the GraphQL Admin API adds bin-based inventory and count APIs so you can track stock by bin at each location instead of by level and state. Existing inventory reads an…",
@@ -114,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "11h",
+      "date": "18h",
       "relevance": "Medium",
       "title": "Adding idempotency for `returnCreate`, `returnProcess`, and `returnRequest` mutations",
       "summary": "Starting in API version 2027-01, the returnCreate, returnProcess, and returnRequest mutations in the GraphQL Admin API accept the optional @idempotent directive. When you pass an idempotency key, a re…",
@@ -127,7 +127,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "11h",
+      "date": "19h",
       "relevance": "Medium",
       "title": "Merchant organization custom apps are now paused after 180 days of no activity",
       "summary": "Shopify now pauses API access for custom apps owned by a merchant organization after 180 days of no activity. This protects stores by preventing unused access tokens from being misused if they're ever…",
@@ -140,7 +140,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "21h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "@shopify/cli-hydrogen@13.2.2",
       "summary": "Patch Changes Update @shopify/oxygen-cli to 6.0.2 to remove unused deployment telemetry requests. (#4565) by @jgodson Forward SIGINT, SIGTERM, and SIGQUIT to the respawned --experimental-vm-modules ch…",
