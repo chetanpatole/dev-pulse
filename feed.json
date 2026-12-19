@@ -1,29 +1,42 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T21:38:41Z",
+    "generatedAt": "2026-12-19T04:00:28Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "@shopify/mini-oxygen@4.5.0",
-    "what_changed": "Minor Changes Expose compatibilityDate directly on OxygenPluginOptions in @shopify/mini-oxygen/vite with calendar-date validation, and check environments.ssr.build.outDir before falling back to dist/server during vite preview. Patch Changes Cancel pending file-watcher reload timers when disposing the Node MiniOxygen runtime so file changes cannot trigger reloads after dispose(). Forward the incomi…",
+    "headline": "Polaris 2.1 release candidate update",
+    "what_changed": "polaris-2.1-rc.js and @shopify/polaris-types@next now include new table filters, React 18 event handler support, and layout, accessibility, and performance fixes. If your app is using 2.1-rc, you'll get the updates automatically upon refresh. Potential action required Date picker code writes: Setting value on date picker from code now fires non-bubbling input and change events, so parent form list…",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
     "code_lang": "",
     "code_example": "",
     "hashtags": [],
-    "source": "Hydrogen",
-    "link": "https://github.com/Shopify/hydrogen/releases/tag/%40shopify%2Fmini-oxygen%404.5.0",
+    "source": "Changelog",
+    "link": "https://shopify.dev/changelog/polaris-2-1-release-candidate-update",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
+      "source": "Changelog",
+      "date": "6h",
+      "relevance": "Medium",
+      "title": "Polaris 2.1 release candidate update",
+      "summary": "polaris-2.1-rc.js and @shopify/polaris-types@next now include new table filters, React 18 event handler support, and layout, accessibility, and performance fixes. If your app is using 2.1-rc, you'll g…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/polaris-2-1-release-candidate-update"
+    },
+    {
+      "type": "Update",
       "source": "Hydrogen",
-      "date": "1h",
+      "date": "8h",
       "relevance": "Medium",
       "title": "@shopify/mini-oxygen@4.5.0",
       "summary": "Minor Changes Expose compatibilityDate directly on OxygenPluginOptions in @shopify/mini-oxygen/vite with calendar-date validation, and check environments.ssr.build.outDir before falling back to dist/s…",
@@ -36,7 +49,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "1h",
+      "date": "8h",
       "relevance": "Medium",
       "title": "@shopify/hydrogen@2026.10.5",
       "summary": "Minor Changes Add createAppProxyServerHandlers(). Shopify apps such as Digital Downloads, reviews, wishlists, and loyalty programs serve pages and endpoints through app proxy URLs (/apps/*, /a/*, /com…",
@@ -49,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "write_market_metafields scope restricted to app-owned market metafields",
       "summary": "You can no longer use the write_market_metafields access scope to write to merchant-owned market metafields or definitions. This is a breaking change across all supported GraphQL Admin API versions if…",
@@ -62,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Added `updatedAt` field to `InventoryTransfer`, `InventoryShipment`, and `InventoryCount`",
       "summary": "The GraphQL Admin API adds a non-null updatedAt field to InventoryTransfer, InventoryShipment, and InventoryCount starting in API version 2027-01. Apps that read inventory transfers, shipments, or cou…",
@@ -75,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "REST Admin API fulfillment responses will require protected customer data access for customer fields",
       "summary": "Starting January 19, 2027, REST Admin API fulfillment responses will apply protected customer data rules in all API versions, rolling out gradually over the following weeks. If your app isn't approved…",
@@ -88,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Record inventory counts and track stock by bin",
       "summary": "The 2027-01 release candidate of the GraphQL Admin API adds bin-based inventory and count APIs so you can track stock by bin at each location instead of by level and state. Existing inventory reads an…",
@@ -101,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Adding idempotency for `returnCreate`, `returnProcess`, and `returnRequest` mutations",
       "summary": "Starting in API version 2027-01, the returnCreate, returnProcess, and returnRequest mutations in the GraphQL Admin API accept the optional @idempotent directive. When you pass an idempotency key, a re…",
@@ -114,7 +127,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "5h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Merchant organization custom apps are now paused after 180 days of no activity",
       "summary": "Shopify now pauses API access for custom apps owned by a merchant organization after 180 days of no activity. This protects stores by preventing unused access tokens from being misused if they're ever…",
@@ -127,7 +140,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "15h",
+      "date": "21h",
       "relevance": "Medium",
       "title": "@shopify/cli-hydrogen@13.2.2",
       "summary": "Patch Changes Update @shopify/oxygen-cli to 6.0.2 to remove unused deployment telemetry requests. (#4565) by @jgodson Forward SIGINT, SIGTERM, and SIGQUIT to the respawned --experimental-vm-modules ch…",
@@ -140,7 +153,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "23h",
+      "date": "1d",
       "relevance": "Medium",
       "title": "Important security updates released for Shopify’s official app packages",
       "summary": "We've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security Advisory for each update. Upgrade to the patched versions as…",
@@ -162,24 +175,11 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/introducing-partner-health-in-the-dev-dashboard"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "1d",
-      "relevance": "Medium",
-      "title": "Shopify Functions cart input corrects discount allocations and fixed-amount values in API version 2027-04",
-      "summary": "As of API version 2027-04, the Shopify Functions cart input gives correct discount data for bundle lines, split lines, and fixed-amount discounts. Earlier versions give wrong data in these three cases…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/functions-cart-input-corrected-discounts-2027-04"
     }
   ],
   "recap": {
-    "dateRange": "Dec 11 – Dec 18",
-    "basis": "Based on 37 updates this week",
+    "dateRange": "Dec 12 – Dec 19",
+    "basis": "Based on 36 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
