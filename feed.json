@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T11:41:56Z",
+    "generatedAt": "2026-12-20T16:53:35Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -127,7 +127,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "1d",
+      "date": "2d",
       "relevance": "Medium",
       "title": "Merchant organization custom apps are now paused after 180 days of no activity",
       "summary": "Shopify now pauses API access for custom apps owned by a merchant organization after 180 days of no activity. This protects stores by preventing unused access tokens from being misused if they're ever…",
