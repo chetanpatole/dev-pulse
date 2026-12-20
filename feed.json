@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T03:49:27Z",
+    "generatedAt": "2026-12-20T11:41:56Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -140,7 +140,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "1d",
+      "date": "2d",
       "relevance": "Medium",
       "title": "@shopify/cli-hydrogen@13.2.2",
       "summary": "Patch Changes Update @shopify/oxygen-cli to 6.0.2 to remove unused deployment telemetry requests. (#4565) by @jgodson Forward SIGINT, SIGTERM, and SIGQUIT to the respawned --experimental-vm-modules ch…",
