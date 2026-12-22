@@ -1,29 +1,55 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T14:22:15Z",
+    "generatedAt": "2026-12-22T00:05:43Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
   "insight": {
     "action_needed": false,
     "deadline": "",
-    "headline": "5.2.9",
-    "what_changed": "What's Changed Theme Filter internal rendering parameters and restrict proxied paths and request origins in shopify theme dev",
+    "headline": "Analytics UI 1.1: ShopifyQL date picker, custom metric cards, and query updates",
+    "what_changed": "analytics-ui-1.js and @shopify/analytics-ui-types@1.1.0 now include a ShopifyQL date picker, a metric card for custom app data, and shopify.shopifyQL.updateQuery() to apply date ranges to queries. If your app loads analytics-ui-1.js, then it receives the new components, refreshed chart card design, and fixes automatically when the page refreshes. What's new in Analytics UI 1.1 Analytics UI 1.1 add…",
     "developer_impact": "",
     "merchant_impact": "",
     "why_it_matters": "",
     "code_lang": "",
     "code_example": "",
     "hashtags": [],
-    "source": "CLI",
-    "link": "https://github.com/Shopify/cli/releases/tag/5.2.9",
+    "source": "Changelog",
+    "link": "https://shopify.dev/changelog/analytics-ui-1-1-shopifyql-date-picker-custom-metric-cards-and-query-updates",
     "also_worth_knowing": []
   },
   "updates": [
     {
       "type": "Update",
-      "source": "CLI",
+      "source": "Changelog",
       "date": "2h",
+      "relevance": "Medium",
+      "title": "Analytics UI 1.1: ShopifyQL date picker, custom metric cards, and query updates",
+      "summary": "analytics-ui-1.js and @shopify/analytics-ui-types@1.1.0 now include a ShopifyQL date picker, a metric card for custom app data, and shopify.shopifyQL.updateQuery() to apply date ranges to queries. If…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/analytics-ui-1-1-shopifyql-date-picker-custom-metric-cards-and-query-updates"
+    },
+    {
+      "type": "Update",
+      "source": "Changelog",
+      "date": "6h",
+      "relevance": "Medium",
+      "title": "App security updates: Update your Shopify app packages",
+      "summary": "This is our last weekly security roundup before the holidays, so you can focus on finishing the year strong. This week's updates cover security fixes for our official app packages, final reminders for…",
+      "impact": "Mainly affects developers",
+      "action_needed": false,
+      "deadline": "",
+      "hashtags": [],
+      "link": "https://shopify.dev/changelog/app-security-updates-update-your-shopify-app-packages"
+    },
+    {
+      "type": "Update",
+      "source": "CLI",
+      "date": "12h",
       "relevance": "Medium",
       "title": "5.2.9",
       "summary": "What's Changed Theme Filter internal rendering parameters and restrict proxied paths and request origins in shopify theme dev",
@@ -36,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Polaris 2.1 release candidate update",
       "summary": "polaris-2.1-rc.js and @shopify/polaris-types@next now include new table filters, React 18 event handler support, and layout, accessibility, and performance fixes. If your app is using 2.1-rc, you'll g…",
@@ -49,7 +75,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "@shopify/mini-oxygen@4.5.0",
       "summary": "Minor Changes Expose compatibilityDate directly on OxygenPluginOptions in @shopify/mini-oxygen/vite with calendar-date validation, and check environments.ssr.build.outDir before falling back to dist/s…",
@@ -62,7 +88,7 @@
     {
       "type": "Update",
       "source": "Hydrogen",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "@shopify/hydrogen@2026.10.5",
       "summary": "Minor Changes Add createAppProxyServerHandlers(). Shopify apps such as Digital Downloads, reviews, wishlists, and loyalty programs serve pages and endpoints through app proxy URLs (/apps/*, /a/*, /com…",
@@ -75,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "write_market_metafields scope restricted to app-owned market metafields",
       "summary": "You can no longer use the write_market_metafields access scope to write to merchant-owned market metafields or definitions. This is a breaking change across all supported GraphQL Admin API versions if…",
@@ -88,7 +114,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Added `updatedAt` field to `InventoryTransfer`, `InventoryShipment`, and `InventoryCount`",
       "summary": "The GraphQL Admin API adds a non-null updatedAt field to InventoryTransfer, InventoryShipment, and InventoryCount starting in API version 2027-01. Apps that read inventory transfers, shipments, or cou…",
@@ -101,7 +127,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "REST Admin API fulfillment responses will require protected customer data access for customer fields",
       "summary": "Starting January 19, 2027, REST Admin API fulfillment responses will apply protected customer data rules in all API versions, rolling out gradually over the following weeks. If your app isn't approved…",
@@ -114,7 +140,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Record inventory counts and track stock by bin",
       "summary": "The 2027-01 release candidate of the GraphQL Admin API adds bin-based inventory and count APIs so you can track stock by bin at each location instead of by level and state. Existing inventory reads an…",
@@ -127,7 +153,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Adding idempotency for `returnCreate`, `returnProcess`, and `returnRequest` mutations",
       "summary": "Starting in API version 2027-01, the returnCreate, returnProcess, and returnRequest mutations in the GraphQL Admin API accept the optional @idempotent directive. When you pass an idempotency key, a re…",
@@ -140,7 +166,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "2d",
+      "date": "3d",
       "relevance": "Medium",
       "title": "Merchant organization custom apps are now paused after 180 days of no activity",
       "summary": "Shopify now pauses API access for custom apps owned by a merchant organization after 180 days of no activity. This protects stores by preventing unused access tokens from being misused if they're ever…",
@@ -149,37 +175,11 @@
       "deadline": "",
       "hashtags": [],
       "link": "https://shopify.dev/changelog/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity"
-    },
-    {
-      "type": "Update",
-      "source": "Hydrogen",
-      "date": "3d",
-      "relevance": "Medium",
-      "title": "@shopify/cli-hydrogen@13.2.2",
-      "summary": "Patch Changes Update @shopify/oxygen-cli to 6.0.2 to remove unused deployment telemetry requests. (#4565) by @jgodson Forward SIGINT, SIGTERM, and SIGQUIT to the respawned --experimental-vm-modules ch…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://github.com/Shopify/hydrogen/releases/tag/%40shopify%2Fcli-hydrogen%4013.2.2"
-    },
-    {
-      "type": "Update",
-      "source": "Changelog",
-      "date": "3d",
-      "relevance": "Medium",
-      "title": "Important security updates released for Shopify’s official app packages",
-      "summary": "We've released security updates for Shopify's official app packages for JavaScript, Ruby, PHP, and Python, and published a GitHub Security Advisory for each update. Upgrade to the patched versions as…",
-      "impact": "Mainly affects developers",
-      "action_needed": false,
-      "deadline": "",
-      "hashtags": [],
-      "link": "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages"
     }
   ],
   "recap": {
-    "dateRange": "Dec 14 – Dec 21",
-    "basis": "Based on 36 updates this week",
+    "dateRange": "Dec 15 – Dec 22",
+    "basis": "Based on 34 updates this week",
     "headline": "A quieter week.",
     "themes": [],
     "actions": [],
