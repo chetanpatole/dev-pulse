@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T21:26:17Z",
+    "generatedAt": "2026-12-27T04:32:56Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -49,7 +49,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "4d",
+      "date": "5d",
       "relevance": "Medium",
       "title": "Analytics UI 1.1: ShopifyQL date picker, custom metric cards, and query updates",
       "summary": "analytics-ui-1.js and @shopify/analytics-ui-types@1.1.0 now include a ShopifyQL date picker, a metric card for custom app data, and shopify.shopifyQL.updateQuery() to apply date ranges to queries. If…",
@@ -88,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "7d",
+      "date": "8d",
       "relevance": "Medium",
       "title": "Polaris 2.1 release candidate update",
       "summary": "polaris-2.1-rc.js and @shopify/polaris-types@next now include new table filters, React 18 event handler support, and layout, accessibility, and performance fixes. If your app is using 2.1-rc, you'll g…",
@@ -178,7 +178,7 @@
     }
   ],
   "recap": {
-    "dateRange": "Dec 19 – Dec 26",
+    "dateRange": "Dec 20 – Dec 27",
     "basis": "Based on 5 updates this week",
     "headline": "A quieter week.",
     "themes": [],
