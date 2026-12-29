@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T01:30:47Z",
+    "generatedAt": "2026-12-29T14:37:12Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -75,7 +75,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "7d",
+      "date": "8d",
       "relevance": "Medium",
       "title": "5.2.9",
       "summary": "What's Changed Theme Filter internal rendering parameters and restrict proxied paths and request origins in shopify theme dev",
