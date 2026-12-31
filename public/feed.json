@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T05:11:46Z",
+    "generatedAt": "2026-12-31T13:56:46Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "12h",
+      "date": "20h",
       "relevance": "Medium",
       "title": "5.2.10",
       "summary": "What's Changed App shopify app dev now serves UI extension previews under a URL path that is unique to each run. After you restart app dev, open the new preview link or scan the new QR code. Theme She…",
@@ -88,7 +88,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "9d",
+      "date": "10d",
       "relevance": "Medium",
       "title": "5.2.9",
       "summary": "What's Changed Theme Filter internal rendering parameters and restrict proxied paths and request origins in shopify theme dev",
