@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T23:40:13Z",
+    "generatedAt": "2026-12-31T05:11:46Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "CLI",
-      "date": "6h",
+      "date": "12h",
       "relevance": "Medium",
       "title": "5.2.10",
       "summary": "What's Changed App shopify app dev now serves UI extension previews under a URL path that is unique to each run. After you restart app dev, open the new preview link or scan the new QR code. Theme She…",
@@ -178,7 +178,7 @@
     }
   ],
   "recap": {
-    "dateRange": "Dec 23 – Dec 30",
+    "dateRange": "Dec 24 – Dec 31",
     "basis": "Based on 1 updates this week",
     "headline": "A quieter week.",
     "themes": [],
