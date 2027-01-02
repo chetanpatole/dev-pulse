@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T23:17:08Z",
+    "generatedAt": "2027-01-02T04:59:33Z",
     "lastSynced": "just now",
     "repo": "https://github.com/chetanpatole/dev-pulse"
   },
@@ -23,7 +23,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Read and write marketed resources on marketing activities",
       "summary": "As of GraphQL Admin API version 2027-01, apps can specify and retrieve the products, collections, or shop promoted by a marketing activity. For example, an email marketing app can associate the featur…",
@@ -36,7 +36,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Translate checkout and accounts configurations with the GraphQL Admin API",
       "summary": "In GraphQL Admin API version 2027-01, translation apps can translate the content of checkout and customer accounts configurations. To support it, add the new CHECKOUT_AND_ACCOUNTS_CUSTOM_CONTENT resou…",
@@ -49,7 +49,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Run checkout A/B tests on headless storefronts with rolloutsAssign",
       "summary": "As of Storefront API 2027-01, headless storefronts and mobile apps can assign buyers to checkout A/B tests in Shopify Rollouts with the new rolloutsAssign mutation. Call it from your server or app bef…",
@@ -62,7 +62,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Batches are now available in the GraphQL Admin API",
       "summary": "As of GraphQL Admin API version 2027-01, your app can create and manage batches. Merchants use batches to group fulfillment orders so that staff can pick, print, and pack many orders at once. No actio…",
@@ -75,7 +75,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Mutations can't remove products from Shopify-managed publications",
       "summary": "As of GraphQL Admin API version 2027-01, the publishableUnpublish, productUnpublish, and collectionUnpublish mutations return a userError when every publication they target is managed by Shopify, and…",
@@ -88,7 +88,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "6h",
+      "date": "11h",
       "relevance": "Medium",
       "title": "Query SP Fee Details with the GraphQL Admin API",
       "summary": "As of GraphQL Admin API version 2027-01, the feeDetails query lets you retrieve specialized fees charged to a shop and match each fee to its related order transaction. This change affects apps that us…",
@@ -101,7 +101,7 @@
     {
       "type": "Update",
       "source": "Changelog",
-      "date": "8h",
+      "date": "13h",
       "relevance": "Medium",
       "title": "Set shipping rates by radius or postal code with sub-region markets",
       "summary": "As of API version 2027-01, the GraphQL Admin API adds a new way to define the area a sub-region market covers. Use the zone field to specify a radius around a location or a list of postal codes, then…",
@@ -178,7 +178,7 @@
     }
   ],
   "recap": {
-    "dateRange": "Dec 25 – Jan 01",
+    "dateRange": "Dec 26 – Jan 02",
     "basis": "Based on 8 updates this week",
     "headline": "A quieter week.",
     "themes": [],
